@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AuthCore.Api/AuthCore.Api.csproj" />
+    <Project Path="src/AuthCore.Application/AuthCore.Application.csproj" />
+    <Project Path="src/AuthCore.Domain/AuthCore.Domain.csproj" />
+    <Project Path="src/AuthCore.Infrastructure/AuthCore.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AuthCore.IntegrationTests/AuthCore.IntegrationTests.csproj" />
+    <Project Path="tests/AuthCore.UnitTests/AuthCore.UnitTests.csproj" />
+  </Folder>
+</Solution>
